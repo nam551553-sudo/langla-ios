@@ -34,9 +34,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Apply verified cave and refinement client 215345453
+      - name: Apply verified cave and refinement client 215345455
         run: |
-          echo "a8ca8c8c17e71d10dcd2d03974555141abfe0f0be9e99f68f54c1b3fffc7495c  ios-cave-update.zip" | shasum -a 256 -c -
+          echo "ad1206b137bd498f8a9c41b19b44ae3c86464f0dd61d57c3852bb4cc3b37b913  ios-cave-update.zip" | shasum -a 256 -c -
           unzip -oq ios-cave-update.zip -d .
       - name: Read release build number
         id: metadata
@@ -74,9 +74,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Apply verified cave and refinement client 215345453
+      - name: Apply verified cave and refinement client 215345455
         run: |
-          echo "a8ca8c8c17e71d10dcd2d03974555141abfe0f0be9e99f68f54c1b3fffc7495c  ios-cave-update.zip" | shasum -a 256 -c -
+          echo "ad1206b137bd498f8a9c41b19b44ae3c86464f0dd61d57c3852bb4cc3b37b913  ios-cave-update.zip" | shasum -a 256 -c -
           unzip -oq ios-cave-update.zip -d .
       - uses: actions/download-artifact@v4
         with:
@@ -119,9 +119,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Apply verified cave and refinement client 215345453
+      - name: Apply verified cave and refinement client 215345455
         run: |
-          echo "a8ca8c8c17e71d10dcd2d03974555141abfe0f0be9e99f68f54c1b3fffc7495c  ios-cave-update.zip" | shasum -a 256 -c -
+          echo "ad1206b137bd498f8a9c41b19b44ae3c86464f0dd61d57c3852bb4cc3b37b913  ios-cave-update.zip" | shasum -a 256 -c -
           unzip -oq ios-cave-update.zip -d .
       - uses: actions/download-artifact@v4
         with:
